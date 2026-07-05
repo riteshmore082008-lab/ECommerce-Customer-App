@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ECommerce-Customer-App</string>
+    <string name="add_to_card">Add to card</string>
+    <string name="total_0">Total : $0</string>
+</resources>
